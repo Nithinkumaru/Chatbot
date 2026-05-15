@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chatbot</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/chatbot.css">
+</head>
+
+<body>
+
+    <!-- Chatbot Launcher -->
+    <button class="chatbot-launcher" id="chatbotLauncher">
+        <i class="fa-solid fa-robot"></i>
+    </button>
+
+    <!-- Chatbot Container -->
+    <div class="chatbot-container" id="chatbotContainer" aria-hidden="true">
+
+        <!-- Header -->
+        <div class="chatbot-header">
+
+            <div class="chatbot-title">
+                <div class="dot dot-green"></div>
+                <span>AI Chatbot</span>
+            </div>
+
+            <button id="chatbotClose">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <!-- Messages -->
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="chatbot-message bot">
+                Hello 👋 How can I help you?
+            </div>
+        </div>
+
+        <!-- Input -->
+        <div class="chatbot-input">
+
+            <input type="text" id="chatbotInput" placeholder="Type a message...">
+
+            <button id="chatbotSend">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="./js/chatbot.js"></script>
+
+</body>
+
+</html>
